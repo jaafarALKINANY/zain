@@ -129,7 +129,7 @@
         '<figure class="fig"><div class="bridge">' +
         '<div class="bridge__c rv"><span class="mono" style="color:var(--lav)">Global companies</span><h3>Pharmaceutical, medical device, and health product companies</h3><ul><li>Seeking market access in Iraq</li><li>Entering or expanding in the Iraqi market</li></ul></div>' +
         '<div class="bridge__a" aria-hidden="true"></div>' +
-        '<div class="bridge__c bridge__c--mid rv" style="--d:120ms"><div style="width:44px">' + Z.mark(44, false) + '</div><span class="mono" style="color:var(--gold-hi)">Scientific Drug Bureau · Baghdad</span><h3>Zain Pharma</h3><ul><li>Expert regulatory services</li><li>Tender business services</li><li>Private market services</li></ul></div>' +
+        '<div class="bridge__c bridge__c--mid rv" style="--d:120ms"><div style="width:44px">' + Z.mark(44, false, null, true) + '</div><span class="mono" style="color:var(--gold-hi)">Scientific Drug Bureau · Baghdad</span><h3>Zain Pharma</h3><ul><li>Expert regulatory services</li><li>Tender business services</li><li>Private market services</li></ul></div>' +
         '<div class="bridge__a" aria-hidden="true"></div>' +
         '<div class="bridge__c rv" style="--d:240ms"><span class="mono" style="color:var(--lav)">Iraq\'s healthcare market</span><h3>A rapidly evolving healthcare and pharmaceutical sector</h3><ul><li>Complex regulatory landscape</li><li>Public procurement systems</li><li>Private healthcare market</li></ul></div></div>' +
         '<figcaption>Zain Pharma sits between global healthcare companies and the Iraqi market, handling registration, procurement and supply.</figcaption></figure>' +

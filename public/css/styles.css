@@ -502,7 +502,7 @@ a.rad__n:hover, .rad__n:hover { background: rgba(255, 255, 255, .12); transform:
 
 /* ---------- reveal and motion ---------- */
 img.broken { display: none; }
-.rv { opacity: .5; transform: translateY(20px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0ms); }
+.rv { opacity: .5; transform: translateY(26px) scale(.992); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--d, 0ms); }
 .rv.in, html.noio .rv { opacity: 1; transform: none; }
 .rvf { opacity: .5; transition: opacity .9s var(--ease); transition-delay: var(--d, 0ms); }
 .rvf.in, html.noio .rvf { opacity: 1; }
@@ -756,3 +756,42 @@ img.broken { display: none; }
 .hero__media--art::after { background: linear-gradient(0deg, rgba(11, 10, 36, .16), transparent 35%); }
 @media (max-width: 720px) { .hero__media--art { aspect-ratio: 4 / 3; } }
 .hero__media--art + .glance { margin-top: clamp(20px, 2.4vw, 32px); }
+
+
+/* ---------- icons: duotone (violet/gold) on glossy tiles ---------- */
+.i2 { overflow: visible; }
+.i2 .a { stroke: var(--ic-a, #c9a84c); }
+.i2 .f { fill: var(--ic-a, #c9a84c); stroke: none; }
+.i2 .t { fill: var(--ic-t, rgba(201, 168, 76, .26)); stroke: none; }
+.ico { --ic-a: #f4de96; --ic-t: rgba(255, 255, 255, .24); position: relative; overflow: hidden; transition: transform .55s var(--ease), box-shadow .55s var(--ease); }
+.ico::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(155deg, rgba(255, 255, 255, .34), rgba(255, 255, 255, 0) 48%); pointer-events: none; }
+.ico .i2 { position: relative; z-index: 1; }
+.card--d .ico, .card--ink .ico, .lane__h .ico, .rad__n .ico, .org__top .ico, .dept--ink .ico { --ic-a: #4a44a0; --ic-t: rgba(255, 255, 255, .46); }
+a.card:hover .ico, .card.hov:hover .ico, .sector:hover .ico, .lane:hover .ico { transform: translateY(-3px) rotate(-4deg); }
+
+@keyframes icdraw { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+@keyframes icpop { from { transform: scale(0); opacity: 0; } to { transform: none; opacity: 1; } }
+.rv.in .i2 .a, .rvf.in .i2 .a { animation: icdraw 1.1s var(--ease) .35s backwards; }
+.rv.in .i2 .f, .rvf.in .i2 .f { transform-box: fill-box; transform-origin: center; animation: icpop .6s var(--ease) .8s backwards; }
+
+/* ---------- motion: living mark, progress bar, parallax, soft image reveals ---------- */
+.beads circle { transform-box: fill-box; transform-origin: center; }
+@keyframes beadIn { from { transform: scale(0); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes bead { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.76); opacity: .7; } }
+.beads--live circle { animation: beadIn .8s var(--ease) calc(var(--i) * 28ms) backwards, bead 5.2s ease-in-out calc(1.9s + var(--i) * 110ms) infinite; }
+
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 70; pointer-events: none; }
+.progress i { display: block; height: 100%; transform-origin: left center; transform: scaleX(0); background: linear-gradient(90deg, #8d87e6, #e6d295 55%, #d8b24a); box-shadow: 0 0 10px rgba(216, 178, 74, .55); }
+
+.ph__media img { transform: translate3d(0, var(--py, 0px), 0) scale(1.05); will-change: transform; }
+.sector.rv:not(.in) .ph-img img { transform: scale(1.14); }
+html.noio .sector.rv .ph-img img { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .beads--live circle { animation: none; }
+  .rv.in .i2 .a, .rvf.in .i2 .a, .rv.in .i2 .f, .rvf.in .i2 .f { animation: none; }
+  .ph__media img { transform: none; will-change: auto; }
+  .sector.rv:not(.in) .ph-img img { transform: none; }
+  .progress { display: none; }
+  a.card:hover .ico, .card.hov:hover .ico, .sector:hover .ico, .lane:hover .ico { transform: none; }
+}

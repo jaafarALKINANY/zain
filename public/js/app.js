@@ -138,12 +138,37 @@
         tick = false;
         var y = window.pageYOffset || document.documentElement.scrollTop;
         hdr.classList.toggle('solid', y > 24);
+        safe(function () { progress(y); });
+        safe(parallax);
         safe(litStatements); safe(tintLnav);
       });
     }
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     onScroll();
+  }
+  /* thin gold reading-progress bar under the very top edge */
+  var bar = null;
+  function progress(y) {
+    if (reduce) return;
+    if (!bar) {
+      var w = document.createElement('div'); w.className = 'progress'; w.setAttribute('aria-hidden', 'true');
+      bar = document.createElement('i'); w.appendChild(bar); document.body.appendChild(w);
+    }
+    var max = (document.documentElement.scrollHeight || 0) - (window.innerHeight || 0);
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.max(0, Math.min(1, y / max)).toFixed(4) : 0) + ')';
+  }
+  /* light parallax: page-hero pictures drift a little slower than the page */
+  function parallax() {
+    if (reduce) return;
+    var vh = window.innerHeight || 800;
+    app.querySelectorAll('.ph__media').forEach(function (m) {
+      var r = m.getBoundingClientRect();
+      if (r.bottom < -60 || r.top > vh + 60) return;
+      var k = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2);     // -1 (above) .. 1 (below)
+      var py = Math.max(-1, Math.min(1, k)) * r.height * -0.035;
+      var img = m.querySelector('img'); if (img) img.style.setProperty('--py', py.toFixed(1) + 'px');
+    });
   }
   /* the sticky local nav turns dark while it sits over a dark chapter */
   function tintLnav() {
@@ -472,7 +497,7 @@
     return isRoute(h) ? h : 'home';
   }
   function enhance() {
-    safe(enhanceReveal); safe(enhanceStatements); safe(enhanceMaps); safe(enhanceGroups); safe(enhancePop); safe(enhanceClock); safe(tintLnav);
+    safe(enhanceReveal); safe(enhanceStatements); safe(enhanceMaps); safe(enhanceGroups); safe(enhancePop); safe(enhanceClock); safe(tintLnav); safe(parallax);
   }
   function swap(first) {
     var r = routeName();

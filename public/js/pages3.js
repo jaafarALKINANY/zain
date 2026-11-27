@@ -29,7 +29,7 @@
   function bars(rows, label) {
     var max = Math.max.apply(null, rows.map(function (r) { return r.v; }));
     return '<ul class="bars" aria-label="' + label + '">' + rows.map(function (r, i) {
-      return '<li style="--i:' + i + '"><span class="bars__l">' + r.t + '</span><span class="bars__t" aria-hidden="true"><span class="bars__b" style="--w:' + (r.v / max * 100).toFixed(1) + '%"></span></span><span class="bars__v">' + r.v + '</span></li>';
+      return '<li style="--i:' + i + '"><span class="bars__l">' + r.t + '</span><span class="bars__t" aria-hidden="true"><span class="bars__b" style="--w:' + (r.v / max * 100).toFixed(1) + '%"></span></span><span class="bars__v" data-count="' + r.v + '">' + r.v + '</span></li>';
     }).join('') + '</ul>';
   }
 
