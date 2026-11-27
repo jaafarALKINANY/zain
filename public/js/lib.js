@@ -51,20 +51,17 @@
     return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + sw + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none">' + (ICONS[name] || '') + '</svg>';
   }
 
-  // Pearl-bead mark of the Zain Pharma identity (viewBox 160 160 760 760)
-  var BIG = [[243,443],[540,852],[243,636],[723,792],[837,637],[356,288],[837,444],[723,288],[356,792]];
-  var SMALL = [[572,228],[508,228]];
-  var MID = [[324,542],[366,669],[364,415],[714,411],[756,538],[716,665],[475,746],[609,745],[471,335],[605,334]];
-  var INNER = [[540,687],[400,585],[540,393],[400,494],[626,421],[454,421],[626,659],[680,585],[453,659],[680,495]];
+  // Zain Pharma mark: the official dot ring, 10 large + 10 medium + 10 small beads (geometry measured from the profile logo; viewBox 0 0 140.15 145.81)
+  var BIG = [[34.52,23.97],[12.56,91.53],[12.58,54.23],[34.50,121.80],[105.62,23.99],[127.60,91.54],[127.61,54.24],[105.59,121.79],[70.07,133.29],[70.10,12.51]];
+  var MID = [[103.68,47.92],[57.52,112.84],[56.72,33.22],[104.21,97.12],[82.59,32.92],[83.40,112.56],[35.95,48.65],[28.23,73.33],[36.50,97.85],[111.94,72.43]];
+  var SMALL = [[86.79,49.87],[42.99,64.06],[97.17,64.08],[42.99,81.69],[86.78,95.93],[97.17,81.70],[53.34,49.86],[53.33,95.91],[70.07,44.42],[70.07,101.34]];
   function circles(pts, r) { return pts.map(function (p) { return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + r + '"/>'; }).join(''); }
-  var BEADS = circles(BIG, 65) + circles(MID, 42) + circles(INNER, 20);
-  var SMALLS = circles(SMALL, 32);
-  // tone: 'd' paints the beads dark-on-light (footer); default is the pearl on dark
+  var BEADS = circles(BIG, 12.55) + circles(MID, 8.19) + circles(SMALL, 3.82);
+  // flat, like the real logo: white on dark (default), logo violet on light (tone 'd'), currentColor when flat
   function mark(size, flat, tone) {
     var st = size ? 'width="' + size + '" height="' + size + '"' : 'style="display:block;width:100%;height:auto"';
-    if (flat) return '<svg viewBox="160 160 760 760" ' + st + ' aria-hidden="true" style="flex:none"><g fill="currentColor">' + BEADS + SMALLS + '</g></svg>';
-    if (tone === 'd') return '<svg viewBox="160 160 760 760" ' + st + ' aria-hidden="true" style="flex:none"><g fill="url(#zpBeadD)">' + BEADS + '</g><g fill="url(#zpBeadGold)">' + SMALLS + '</g></svg>';
-    return '<svg viewBox="160 160 760 760" ' + st + ' aria-hidden="true" style="flex:none"><g fill="url(#zpBead)" stroke="rgba(232,230,248,.16)" stroke-width="1.2">' + BEADS + '</g><g fill="url(#zpBeadGold)">' + SMALLS + '</g></svg>';
+    var fill = flat ? 'currentColor' : (tone === 'd' ? '#5D56AF' : '#ffffff');
+    return '<svg viewBox="0 0 140.15 145.81" ' + st + ' aria-hidden="true" style="flex:none"><g fill="' + fill + '">' + BEADS + '</g></svg>';
   }
 
   function head(eyebrow, title, sub) {
