@@ -74,7 +74,7 @@
         '<h1 class="h1">Empowering <em>Market Access</em> in Iraq\'s Healthcare Sector</h1>' +
         '<p class="lead">Zain Pharma is a specialized company offering expert regulatory, tender business, and private market services across Iraq.</p>' +
         '<div class="hero__cta"><a class="btn btn--gold" href="#services">Our Services</a><a class="tlink" href="#contact">Get In Touch ' + chev() + '</a></div></div>' +
-        '<div class="hero__media hero__media--art"><img src="img/hero-iraq.webp" width="1942" height="809" alt="3D illustration of Iraqi landmarks in violet and gold: the spiral minaret of Samarra, the arch of Ctesiphon, the ziggurat of Ur and a golden-domed shrine beside a river" fetchpriority="high" decoding="async"></div>' +
+        '<div class="hero__media hero__media--art"><img src="img/hero-iraq.webp" width="1942" height="809" fetchpriority="high" alt="3D illustration of Iraqi landmarks in violet and gold: the spiral minaret of Samarra, the arch of Ctesiphon, the ziggurat of Ur and a golden-domed shrine beside a river" fetchpriority="high" decoding="async"></div>' +
         '<aside class="glance" aria-label="Zain Pharma at a glance"><div class="stats">' +
         '<div class="stat"><b data-count="3">3</b><span>Group entities</span></div>' +
         '<div class="stat"><b data-count="5">5</b><span>Global Partners</span></div>' +

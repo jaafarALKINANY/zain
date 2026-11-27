@@ -86,7 +86,7 @@
     }).join('');
     var plain = String(o.title).replace(/<[^>]+>/g, '');
     var tags = o.tags ? '<div class="ph__tags">' + o.tags.map(function (t) { return '<a class="chip" href="#' + t.h + '">' + t.t + '</a>'; }).join('') + '</div>' : '';
-    var media = o.img ? '<div class="ph__media"><img src="img/' + o.img + '" alt="" decoding="async"' + (o.pos ? ' style="object-position:' + o.pos + '"' : '') + '></div>' : '';
+    var media = o.img ? '<div class="ph__media"><img src="img/' + o.img + '" alt="" decoding="async" fetchpriority="high"' + (o.pos ? ' style="object-position:' + o.pos + '"' : '') + '></div>' : '';
     return '<div class="lnav"><div class="wrap lnav__in"><span class="lnav__t" aria-hidden="true">' + plain + '</span>' + (o.noCta ? '' : '<a class="btn btn--ink btn--sm" href="#contact">Contact Us</a>') + '</div></div>' +
       '<section class="ph"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a>' + c + '</nav>' +
       '<h1 class="h1">' + o.title + '</h1><p class="lead">' + o.lead + '</p>' + tags + '</div>' + media + '</section>';

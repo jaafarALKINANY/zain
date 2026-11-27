@@ -1,0 +1,15 @@
+{
+  "name": "Zain Pharma Scientific Drug Bureau",
+  "short_name": "Zain Pharma",
+  "description": "Scientific Drug Bureau in Baghdad: regulatory affairs, tender business and market access for pharmaceutical and healthcare companies in Iraq.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#0b0a24",
+  "theme_color": "#0b0a24",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

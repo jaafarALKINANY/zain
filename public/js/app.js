@@ -504,8 +504,11 @@
     ints.forEach(window.clearInterval); ints = [];
     cur = r;
     var pg = P[r];
-    try { app.innerHTML = pg.render(); } catch (e) { app.innerHTML = '<section class="sec"><div class="wrap"><h1 class="h2">This page could not load</h1><p><a class="link" href="#home">Back to the home page</a></p></div></section>'; if (window.console) console.error(e); }
-    document.title = (r === 'home' ? '' : pg.title + ' · ') + SITE;
+    // a prerendered page (scripts/prerender.mjs) already holds this exact markup: keep it and only wire it up
+    var pre = !!first && app.hasAttribute('data-pre') && app.firstElementChild;
+    app.removeAttribute('data-pre');
+    if (!pre) try { app.innerHTML = pg.render(); } catch (e) { app.innerHTML = '<section class="sec"><div class="wrap"><h1 class="h2">This page could not load</h1><p><a class="link" href="#home">Back to the home page</a></p></div></section>'; if (window.console) console.error(e); }
+    if (!pre) document.title = (r === 'home' ? '' : pg.title + ' · ') + SITE;   // prerendered pages keep their own SEO title
     document.body.setAttribute('data-route', r);
     setActive(r); setMobile(false); closeDD();
     window.scrollTo(0, 0);
