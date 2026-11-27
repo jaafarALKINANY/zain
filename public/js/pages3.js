@@ -38,7 +38,7 @@
     title: 'Our Group',
     render: function () {
       return Z.pageHero({
-        crumbs: [{ t: 'About', h: 'about' }, { t: 'Our Group' }], title: 'Our <em>Group</em>', img: 'aerial.webp', pos: '50% 28%',
+        crumbs: [{ t: 'About', h: 'about' }, { t: 'Our Group' }], title: 'Our <em>Group</em>', img: 'aerial.webp', pos: '50% 50%',
         lead: 'Our Group is a leading integrated healthcare and business development institution in Iraq. The group combines three complementary entities that together provide regulatory expertise, scientific promotion, and marketing innovation.',
         tags: [{ h: 'structure', t: 'Organizational Structure' }, { h: 'partners', t: 'Global Partners' }, { h: 'coverage', t: 'Market Coverage' }]
       }) +
@@ -91,7 +91,7 @@
         { i: 'bulb', t: 'Design &amp; Content Team', rows: [{ n: 2, t: 'Graphic Designers' }, { t: 'Copywriter' }, { t: 'Content Creator/Script Writer' }] }
       ];
       return Z.pageHero({
-        crumbs: [{ t: 'About', h: 'about' }, { t: 'Organizational Structure' }], title: 'Organizational <em>Structure</em>', img: 'about.webp', pos: '50% 62%',
+        crumbs: [{ t: 'About', h: 'about' }, { t: 'Organizational Structure' }], title: 'Organizational <em>Structure</em>', img: 'about.webp', pos: '50% 50%',
         lead: 'The teams behind the group\'s three entities: Zain Pharma, Mecca Scientific Bureau and TMUZ.',
         tags: [{ h: 'group', t: 'Our Group' }, { h: 'coverage', t: 'Market Coverage' }, { h: 'contact', t: 'Contact Us' }]
       }) +

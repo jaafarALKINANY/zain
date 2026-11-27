@@ -74,7 +74,7 @@
         '<h1 class="h1">Empowering <em>Market Access</em> in Iraq\'s Healthcare Sector</h1>' +
         '<p class="lead">Zain Pharma is a specialized company offering expert regulatory, tender business, and private market services across Iraq.</p>' +
         '<div class="hero__cta"><a class="btn btn--gold" href="#services">Our Services</a><a class="tlink" href="#contact">Get In Touch ' + chev() + '</a></div></div>' +
-        '<div class="hero__media hero__media--art"><img src="img/hero-iraq.webp" width="1942" height="809" alt="Illustration of Iraqi landmarks in lavender tones: the Ishtar Gate, the Malwiya minaret, Baghdad Tower and a lamassu beside the river" fetchpriority="high" decoding="async"></div>' +
+        '<div class="hero__media hero__media--art"><img src="img/hero-iraq.webp" width="1942" height="809" alt="3D illustration of Iraqi landmarks in violet and gold: the spiral minaret of Samarra, the arch of Ctesiphon, the ziggurat of Ur and a golden-domed shrine beside a river" fetchpriority="high" decoding="async"></div>' +
         '<aside class="glance" aria-label="Zain Pharma at a glance"><div class="stats">' +
         '<div class="stat"><b data-count="3">3</b><span>Group entities</span></div>' +
         '<div class="stat"><b data-count="5">5</b><span>Global Partners</span></div>' +
@@ -85,7 +85,7 @@
         '<span class="eyebrow">Who we are</span><h2 class="h2 rv">About <em>Zain Pharma</em></h2></div>' +
         '<div class="duo__b">' + stmt('Zain Pharma is a specialized company offering expert regulatory, tender business, and private market services across Iraq. Our experienced team provides end-to-end solutions to help pharmaceutical, medical device, and health product companies navigate Iraq\'s complex regulatory landscape, public procurement systems, and private healthcare market.', 'statement--sm') +
         '<p><a class="link" href="#about">More about Zain Pharma ' + chev() + '</a></p></div></div>' +
-        '<div class="frame frame--wide rv" style="margin-top:clamp(48px,6vw,88px)"><img src="img/about.webp" alt="Illustrative scene: two colleagues reviewing files at a boardroom table with a city view" loading="lazy" decoding="async">' + Z.seal() + '</div></div></section>' +
+        '<div class="frame frame--wide rv" style="margin-top:clamp(48px,6vw,88px)"><img src="img/about.webp" alt="3D illustration of a modern boardroom with a long table, laptops and a river city view" loading="lazy" decoding="async">' + Z.seal() + '</div></div></section>' +
 
         '<section class="sec sec--ink"><div class="wrap">' + head('Our Group', 'Three entities, <em>one group</em>', 'Our Group is a leading integrated healthcare and business development institution in Iraq.') +
         Z.logoWall(GROUP.map(function (g) { return { k: g.k, cap: g.short }; }), 'The three entities of the group', 'logos--3') +
@@ -115,14 +115,14 @@
     title: 'About',
     render: function () {
       return Z.pageHero({
-        crumbs: [{ t: 'About' }], title: 'About <em>Zain Pharma</em>', img: 'aerial.webp', pos: '50% 55%',
+        crumbs: [{ t: 'About' }], title: 'About <em>Zain Pharma</em>', img: 'aerial.webp', pos: '50% 50%',
         lead: 'Zain Pharma is a specialized company offering expert regulatory, tender business, and private market services across Iraq.',
         tags: [{ h: 'values', t: 'Core Values' }, { h: 'expertise', t: 'Industry Expertise' }, { h: 'group', t: 'Our Group' }, { h: 'partners', t: 'Global Partners' }]
       }) +
         '<section class="sec sec--paper"><div class="wrap">' +
         stmt('Zain Pharma is a specialized company offering expert regulatory, tender business, and private market services across Iraq. Our experienced team provides end-to-end solutions to help pharmaceutical, medical device, and health product companies navigate Iraq\'s complex regulatory landscape, public procurement systems, and private healthcare market.', 'statement--l') +
         '<div class="split split--top" style="margin-top:clamp(40px,5vw,72px)"><p class="rv muted" style="font-size:clamp(18px,1.7vw,21px);line-height:1.45">Our expertise lies in navigating Iraq\'s complex regulatory requirements, facilitating product registration, and managing public procurement processes to ensure successful market entry and growth for our partners.</p>' +
-        '<div class="frame rv" style="aspect-ratio:3/2"><img src="img/about.webp" alt="Illustrative scene: two colleagues reviewing files at a boardroom table with a city view" loading="lazy" decoding="async">' + Z.seal() + '</div></div></div></section>' +
+        '<div class="frame rv" style="aspect-ratio:3/2"><img src="img/about.webp" alt="3D illustration of a modern boardroom with a long table, laptops and a river city view" loading="lazy" decoding="async">' + Z.seal() + '</div></div></div></section>' +
 
         '<section class="sec sec--ink"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Who we are</span><h2 class="h2 rv">Scientific <em>Excellence</em></h2></div>' +
         '<p class="lead rv" style="--d:120ms">We bridge the gap for global companies seeking market access in Iraq — providing clarity, speed, and confidence to navigate Iraq\'s dynamic pharmaceutical market with ease and success.</p></div>' +
@@ -183,7 +183,7 @@
     title: 'Industry Expertise',
     render: function () {
       return Z.pageHero({
-        crumbs: [{ t: 'About', h: 'about' }, { t: 'Industry Expertise' }], title: 'Industry <em>Expertise</em>', img: 'about.webp', pos: '50% 42%',
+        crumbs: [{ t: 'About', h: 'about' }, { t: 'Industry Expertise' }], title: 'Industry <em>Expertise</em>', img: 'about.webp', pos: '50% 50%',
         lead: 'Comprehensive coverage across four major healthcare product categories in Iraq.',
         tags: [{ h: 'regulatory', t: 'Regulatory Affairs' }, { h: 'services', t: 'Our Services' }]
       }) +
@@ -207,7 +207,7 @@
         return { a: [-90, -38.57, 12.86, 64.29, 115.71, 167.14, 218.57][i], h: s.h, html: '<div class="ico">' + ic(s.i, 26) + '</div><h3>' + s.t + '</h3><span class="k">Open ›</span>' };
       });
       return Z.pageHero({
-        crumbs: [{ t: 'Services' }], title: 'Our <em>Services</em>', img: 'devices.webp', pos: '50% 62%',
+        crumbs: [{ t: 'Services' }], title: 'Our <em>Services</em>', img: 'services.webp', pos: '50% 50%',
         lead: 'End-to-end solutions across regulatory affairs, market access, tender business, and strategic partnership development.',
         tags: [{ h: 'regulatory', t: 'Regulatory Affairs' }, { h: 'tenders', t: 'Tender & Direct Purchase' }, { h: 'government', t: 'Government Affairs' }, { h: 'capabilities', t: 'Provided Services' }]
       }) +
