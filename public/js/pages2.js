@@ -45,7 +45,7 @@
         return '<tr><td class="pn">' + s.t + '</td><td class="fo">' + s.a + '</td><td style="color:var(--muted);font-size:16px;max-width:60ch">' + s.p + '</td></tr>';
       }).join('');
       return Z.pageHero({
-        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Regulatory Affairs' }], title: 'Regulatory <em>Affairs</em>', img: 'regulatory.webp', pos: '50% 58%',
+        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Regulatory Affairs' }], title: 'Regulatory <em>Affairs</em>', img: 'regulatory.webp?v=2', pos: '50% 58%',
         lead: 'Product registration and full compliance with Iraqi health authorities — managing dossier preparation, MOH submissions, and import permissions.',
         tags: [{ h: 'government', t: 'Government Affairs' }, { h: 'expertise', t: 'Industry Expertise' }, { h: 'tenders', t: 'Tender & Direct Purchase' }]
       }) +
@@ -78,7 +78,7 @@
         { n: '04', i: 'bars', t: 'Assisting with price studies and market analysis prior to submission' }
       ];
       return Z.pageHero({
-        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Tender &amp; Direct Purchase' }], title: 'Tender <em>&amp; Direct Purchase</em>', img: 'tenders.webp', pos: '50% 50%',
+        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Tender &amp; Direct Purchase' }], title: 'Tender <em>&amp; Direct Purchase</em>', img: 'tenders.webp?v=2', pos: '50% 50%',
         lead: 'Comprehensive support for companies to participate in Iraq\'s public tenders and direct purchase opportunities with full compliance assurance.',
         tags: [{ h: 'government', t: 'Government Affairs' }, { h: 'regulatory', t: 'Regulatory Affairs' }, { h: 'capabilities', t: 'Provided Services' }]
       }) +
@@ -120,14 +120,14 @@
         { t: 'Sustainable Promotion', p: 'Ongoing CME programs, awareness initiatives, and strong digital presence through TMUZ.' }
       ];
       return Z.pageHero({
-        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Market Access' }], title: 'Market Access <em>Consulting</em>', img: 'hero.webp', pos: '68% 55%',
+        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Market Access' }], title: 'Market Access <em>Consulting</em>', img: 'hero.webp?v=2', pos: '68% 55%',
         lead: 'Strategic guidance for successful market entry into Iraq\'s pharmaceutical and healthcare sector — from analysis to execution.',
         tags: [{ h: 'regulatory', t: 'Regulatory Affairs' }, { h: 'coverage', t: 'Market Coverage' }, { h: 'partners', t: 'Global Partners' }, { h: 'expansion', t: 'Expansion' }]
       }) +
         '<section class="sec sec--paper"><div class="wrap split"><div class="stack"><span class="eyebrow">Market context</span>' +
         '<h2 class="h2 rv">Empowering Market Access in <em>Iraq\'s Healthcare Sector</em></h2>' +
         stmt('The Iraqi healthcare and pharmaceutical sector is rapidly evolving. Regulatory complexity, tender restrictions, and import limitations pose challenges to market entry. Zain Pharma is here to bridge the gap with clarity, speed, and confidence.', 'statement--sm') + '</div>' +
-        '<div class="frame rv" style="aspect-ratio:3/2"><img src="img/aerial.webp" alt="Illustrative aerial view of a river city at golden hour, with bridges over the water" loading="lazy" decoding="async"></div></div></section>' +
+        '<div class="frame rv" style="aspect-ratio:3/2"><img src="img/aerial.webp?v=2" alt="Illustrative aerial view of a river city at golden hour, with bridges over the water" loading="lazy" decoding="async"></div></div></section>' +
 
         '<section class="sec sec--mist"><div class="wrap">' + head('Two sides of one market', 'Opportunities, challenges, <em>and the bridge</em>', 'Opportunities, challenges and the way through them.') +
         '<figure class="fig"><div class="tri">' +
@@ -167,7 +167,7 @@
         { a: 198, i: 'stamp', t: 'Official permits and approvals' }
       ].map(function (n) { return { a: n.a, html: '<div class="ico">' + ic(n.i, 26) + '</div><h3>' + n.t + '</h3>' }; });
       return Z.pageHero({
-        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Government Affairs' }], title: 'Government <em>Affairs</em>', img: 'government.webp', pos: '50% 45%',
+        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Government Affairs' }], title: 'Government <em>Affairs</em>', img: 'government.webp?v=2', pos: '50% 45%',
         lead: 'Managing complex multi-ministry processes to ensure smooth product flow and legal compliance for our partners.',
         tags: [{ h: 'regulatory', t: 'Regulatory Affairs' }, { h: 'tenders', t: 'Tender & Direct Purchase' }, { h: 'market-access', t: 'Market Access' }]
       }) +
@@ -197,7 +197,7 @@
         return '<tr data-grp="' + p.g + '" tabindex="0"><td class="no">' + p.n + '</td><td class="pn">' + Z.logo(p.k) + '</td><td class="co">' + p.c + '</td><td class="fo">' + p.f + '</td></tr>';
       }).join('');
       return Z.pageHero({
-        crumbs: [{ t: 'Partners' }], title: 'Our Global <em>Partners</em>', img: 'handshake.webp', pos: '50% 50%',
+        crumbs: [{ t: 'Partners' }], title: 'Our Global <em>Partners</em>', img: 'handshake.webp?v=2', pos: '50% 50%',
         lead: 'We proudly collaborate with leading international pharmaceutical and medical device companies as their trusted partner in Iraq.',
         tags: [{ h: 'expansion', t: 'Expansion' }, { h: 'market-access', t: 'Market Access' }, { h: 'contact', t: 'Contact Us' }]
       }) +
@@ -237,7 +237,7 @@
         'Build stronger collaborations with government institutions and healthcare providers to deepen our national procurement footprint.'
       ];
       return Z.pageHero({
-        crumbs: [{ t: 'Expansion' }], title: 'Our Expansion <em>Ambitions</em>', img: 'expansion.webp', pos: '50% 55%',
+        crumbs: [{ t: 'Expansion' }], title: 'Our Expansion <em>Ambitions</em>', img: 'expansion.webp?v=2', pos: '50% 55%',
         lead: 'At Zain Pharma, we are driven by a clear vision to expand our presence beyond current boundaries. Our goal is to strengthen our footprint across all regions of Iraq and establish strategic partnerships across the Middle East and neighboring markets.',
         tags: [{ h: 'partners', t: 'Global Partners' }, { h: 'market-access', t: 'Market Access' }, { h: 'contact', t: 'Contact Us' }]
       }) +
@@ -294,7 +294,7 @@
         return { a: [-90, -18, 54, 126, 198][i], html: '<div class="ico">' + ic(c.i, 26) + '</div><h3>' + c.s + '</h3>' };
       });
       return Z.pageHero({
-        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Provided Services' }], title: 'Provided <em>Services</em>', img: 'logistics.webp', pos: '50% 55%',
+        crumbs: [{ t: 'Services', h: 'services' }, { t: 'Provided Services' }], title: 'Provided <em>Services</em>', img: 'logistics.webp?v=2', pos: '50% 55%',
         lead: 'A breakdown of the services offered by the Scientific Office, across Iraq\'s healthcare supply chain.',
         tags: [{ h: 'regulatory', t: 'Regulatory Affairs' }, { h: 'tenders', t: 'Tender & Direct Purchase' }, { h: 'government', t: 'Government Affairs' }]
       }) +
@@ -333,7 +333,7 @@
       var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
       var week = days.map(function (d, i) { return '<span data-d="' + i + '"' + (i < 5 ? ' class="on"' : '') + '>' + d + '</span>'; }).join('');
       return Z.pageHero({
-        crumbs: [{ t: 'Contact Us' }], title: 'Contact <em>Information</em>', img: 'contact.webp', pos: '24% 50%', noCta: true,
+        crumbs: [{ t: 'Contact Us' }], title: 'Contact <em>Information</em>', img: 'contact.webp?v=2', pos: '24% 50%', noCta: true,
         lead: 'Ready to partner with Iraq\'s trusted scientific drug bureau? Reach out — we\'re here to help.',
         tags: [{ h: 'services', t: 'Our Services' }, { h: 'partners', t: 'Global Partners' }]
       }) +

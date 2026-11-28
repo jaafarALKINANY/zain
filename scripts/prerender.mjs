@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const ORIGIN = 'https://www.zainpharma.com';   // canonical host (matches the Search Console property)
-const OG_IMG = ORIGIN + '/img/og-zain-pharma.jpg';
+const OG_IMG = ORIGIN + '/img/og-zain-pharma.jpg?v=2';
 const OG_ALT = 'Zain Pharma Scientific Drug Bureau, Baghdad: regulatory affairs, tenders and market access in Iraq';
 const TODAY = process.env.LASTMOD || new Date().toISOString().slice(0, 10);
 const { chromium } = await import(process.env.PW || 'playwright');
